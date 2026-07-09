@@ -1,0 +1,17 @@
+{
+  "name": "Lost Kingdom Explorer",
+  "shortDescription": "Embark on an epic 3D adventure to explore the lost kingdom, complete quests, and discover hidden treasures!",
+  "version": "1.0.0",
+  "category": "adventure",
+  "languages": ["en"],
+  "cover": {
+    "poster": "cover/poster.jpg"
+  },
+  "platform": {
+    "web": {
+      "start_url": "index.html",
+      "display": "fullscreen",
+      "orientation": "portrait"
+    }
+  }
+}
