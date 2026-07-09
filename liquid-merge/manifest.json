@@ -1,0 +1,10 @@
+{
+  "name": "Liquid Merge",
+  "shortDescription": "A mesmerizing liquid physics tile merging game with flowing droplets and beautiful animations",
+  "version": "1.0.0",
+  "category": "puzzle",
+  "languages": ["en"],
+  "cover": {
+    "poster": "cover/poster.jpg"
+  }
+}

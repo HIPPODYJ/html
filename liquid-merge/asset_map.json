@@ -1,0 +1,20 @@
+{
+  "assets": [
+    {
+      "id": "icon",
+      "url": "icon.png",
+      "type": "image",
+      "subtype": "icon",
+      "aspect_ratio": "1:1",
+      "prompt": "Stylized liquid drop icon with gradient colors"
+    },
+    {
+      "id": "poster",
+      "url": "cover/poster.jpg",
+      "type": "image",
+      "subtype": "poster",
+      "aspect_ratio": "9:16",
+      "prompt": "Beautiful liquid merge game poster with colorful flowing droplets and dark background"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "gridSize": 6,
+  "tileBaseScore": 10,
+  "mergeMultiplier": 2,
+  "maxTileValue": 2048,
+  "spawnRate": 0.8,
+  "flowSpeed": 0.15,
+  "mergeAnimationDuration": 300,
+  "spawnAnimationDuration": 200,
+  "difficultyLevels": [
+    { "name": "Easy", "spawnInterval": 2000, "maxTiles": 8 },
+    { "name": "Normal", "spawnInterval": 1500, "maxTiles": 12 },
+    { "name": "Hard", "spawnInterval": 1000, "maxTiles": 16 }
+  ],
+  "powerUpChance": 0.1,
+  "comboTimeWindow": 1500,
+  "comboMultiplier": 1.5
+}
